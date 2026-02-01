@@ -1,0 +1,1 @@
+# dio-fundamentos-de-ia-generativa-com-bedrock
